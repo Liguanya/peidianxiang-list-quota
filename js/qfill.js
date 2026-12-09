@@ -4,7 +4,7 @@
           ③支持「名称+单位」两列粘贴 ④加载失败明确报错 ⑤未匹配文案修正 */
 (function () {
   'use strict';
-  var VER = '20261209e';
+  var VER = '20261209f';
   var PROF = (function () {
     var p = location.pathname;
     if (/plumbing/.test(p)) return 'water';
