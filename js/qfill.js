@@ -71,7 +71,7 @@
     '<button class="act gh" id="qfCopy">复制结果</button>' +
     '<button class="act gh" id="qfCsv">导出 CSV</button>' +
     '<button class="act gh" id="qfClose">关闭</button></div>' +
-    '<div id="qfTip">匹配口径：先用清单指引（天津2025安装分册 1026 条）按名称相似度选清单，再在对应定额册内选定额子目（含规格就近向上）；定额基价 18733 条。' +
+    '<div id="qfTip">匹配口径：先用清单指引（天津2025 安装+建筑+装饰，'+((window.BID_QDLIB&&BID_QDLIB.items)?BID_QDLIB.items.length:'1600')+' 条）按名称相似度选清单，再在对应定额册内选定额子目（含规格就近向上）；定额基价 18733 条。' +
     '默认全专业检索，勾选「仅本专业」只在本站专业范围内匹配。置信「高」可直接用，「中」建议核对，「低」请人工确认。</div>' +
     '<div id="qfOut"></div></div>';
   document.body.appendChild(mask); document.body.appendChild(box);
