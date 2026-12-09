@@ -1,10 +1,10 @@
-/* 清单定额查漏补缺 v1.1 —— 按项目名称相似度匹配清单指引 + 预算基价
+/* 清单定额查漏补缺 v1.2 —— 按项目名称相似度匹配清单指引 + 预算基价
    依赖：跨域 bid-list-quota/js/qd_lib.js、qdfill.js；本地 data/quota-base-2020.js（基价+名称，懒加载）
    v1.1：①自带基价（此前只加载名称表，定额列恒为「—」）②默认全专业检索，可勾「仅本专业」
           ③支持「名称+单位」两列粘贴 ④加载失败明确报错 ⑤未匹配文案修正 */
 (function () {
   'use strict';
-  var VER = '20261209b';
+  var VER = '20261209e';
   var PROF = (function () {
     var p = location.pathname;
     if (/plumbing/.test(p)) return 'water';
@@ -127,7 +127,7 @@
           if (r2 && r2[0] && (!t || r2[0]['置信'] > t['置信'])) { t = r2[0]; qq = t['定额'] && t['定额'][0]; cross = true; }
         }
         if (!t) {
-          html.push('<tr><td>' + (i + 1) + '</td><td>' + esc(nm) + '</td><td colspan="7" class="t-l">未匹配（分部标题/汇总行/非安装专业项）</td></tr>');
+          html.push('<tr><td>' + (i + 1) + '</td><td>' + esc(nm) + '</td><td colspan="7" class="t-l">未匹配（分部标题/汇总行/非清单项目）</td></tr>');
           lastRows.push([nm, '', '', un, '', '', '', '', '']);
           return;
         }
